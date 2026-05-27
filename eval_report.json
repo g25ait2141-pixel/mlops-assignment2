@@ -1,0 +1,63 @@
+{
+  "children": {
+    "precision": 0.7109826589595376,
+    "recall": 0.615,
+    "f1-score": 0.6595174262734584,
+    "support": 200.0
+  },
+  "comics_graphic": {
+    "precision": 0.8813559322033898,
+    "recall": 0.78,
+    "f1-score": 0.8275862068965517,
+    "support": 200.0
+  },
+  "fantasy_paranormal": {
+    "precision": 0.3904109589041096,
+    "recall": 0.285,
+    "f1-score": 0.32947976878612717,
+    "support": 200.0
+  },
+  "history_biography": {
+    "precision": 0.512,
+    "recall": 0.64,
+    "f1-score": 0.5688888888888889,
+    "support": 200.0
+  },
+  "mystery_thriller_crime": {
+    "precision": 0.6390532544378699,
+    "recall": 0.54,
+    "f1-score": 0.5853658536585366,
+    "support": 200.0
+  },
+  "poetry": {
+    "precision": 0.7839195979899497,
+    "recall": 0.78,
+    "f1-score": 0.7819548872180451,
+    "support": 200.0
+  },
+  "romance": {
+    "precision": 0.5129151291512916,
+    "recall": 0.695,
+    "f1-score": 0.5902335456475584,
+    "support": 200.0
+  },
+  "young_adult": {
+    "precision": 0.39069767441860465,
+    "recall": 0.42,
+    "f1-score": 0.40481927710843374,
+    "support": 200.0
+  },
+  "accuracy": 0.594375,
+  "macro avg": {
+    "precision": 0.602666900758094,
+    "recall": 0.5943750000000001,
+    "f1-score": 0.5934807318097,
+    "support": 1600.0
+  },
+  "weighted avg": {
+    "precision": 0.602666900758094,
+    "recall": 0.594375,
+    "f1-score": 0.5934807318097,
+    "support": 1600.0
+  }
+}
